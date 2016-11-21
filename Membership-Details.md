@@ -1,0 +1,1 @@
+Membership in the Enterprise Ethereum Business Innovation Group is initially limited to its charter members which provide an Ether payment in the amount of 250,000 wei to the Group.
