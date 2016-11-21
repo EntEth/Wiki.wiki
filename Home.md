@@ -17,7 +17,7 @@
 ### [Proposal: System](https://github.com/EntEth/Wiki/wiki/Proposal-Type:-System)
 ### [Proposal: Tool](https://github.com/EntEth/Wiki/wiki/Proposal-Type:-Tool)
 ### [Proposal: Organization](https://github.com/EntEth/Wiki/wiki/Proposal-Type:-Organization)
-### [Proposal: Tactical](https://github.com/EntEth/Wiki/wiki/Proposal-Type:-Tactical)
+### [Proposal: Strategy](https://github.com/EntEth/Wiki/wiki/Proposal-Type:-Strategy)
 
 ## Creation
 ### [Technical Schedule](https://github.com/EntEth/Wiki/wiki/Technical-Schedule)
