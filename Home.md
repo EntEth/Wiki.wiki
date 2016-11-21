@@ -19,6 +19,3 @@
 ### [Proposal: Organization](https://github.com/EntEth/Wiki/wiki/Proposal-Type:-Organization)
 ### [Proposal: Strategy](https://github.com/EntEth/Wiki/wiki/Proposal-Type:-Strategy)
 
-## Creation
-### [Technical Schedule](https://github.com/EntEth/Wiki/wiki/Technical-Schedule)
-### [User Story Fulfillment](https://github.com/EntEth/Wiki/wiki/User-Story-Fulfillment)
