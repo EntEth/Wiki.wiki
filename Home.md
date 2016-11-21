@@ -1,6 +1,6 @@
 # Enterprise Ethereum Business Innovation Group
 ### [Mission Statement](https://github.com/EntEth/Wiki/wiki/Mission-Statement)
-### [Background](https://github.com/ConsenSys/EntEth/Wiki/Background)
+### [Background](https://github.com/ConsenSys/EntEth/Wiki/wiki/Background)
 
 ## Operations
 ### [Incentives and Token Flow](https://github.com/EntEth/Wiki/wiki/Incentives-and-Token-Flow)
