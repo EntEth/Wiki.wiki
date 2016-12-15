@@ -1,13 +1,11 @@
-# Curator Role
-
 Currently Curators of EntEth live across this Github org and the Boardroom Governance dApp. 
 
-## Access
+# Access
 
 *Curators are able to add members to the Boardroom Governance dApp.
 *Curators have owner access to the EntEth Repo
 
-## Responsibilities
+# Responsibilities
 
 By taking on the role of Curator, members agree to:
 *Only Merge Pull Requests for EEPs that are associated with a passed proposal in the Boardroom Governance dApp.
