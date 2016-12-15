@@ -8,12 +8,9 @@ Currently Curators of EntEth live across this Github org and the Boardroom Gover
 # Responsibilities
 
 By taking on the role of Curator, members agree to:
-* Only Merge Pull Requests for EEPs that are associated with a passed proposal in the Boardroom Governance dApp.
 
-* When adding members, add them to both: 
-1. the github repo as members 
-2. the Boardroom dApp as members 
+1.Only Merge Pull Requests for EEPs that are associated with a passed proposal in the Boardroom Governance dApp.
 
-* Only add members to the organization who are approved and have:
-1. sent 250,000 Wei to [update with address once available]
-2. provided a github handle
+2.When adding members, add them to both the **github repo** as members and the **Boardroom Governance dApp** as members 
+
+3.Only add members to the organization who are approved and who have provided an **ethereum address** they control, a transaction hash that proves they **sent 250,000 Wei** to [update once address provided] from that address, and provided a **Github handle**
