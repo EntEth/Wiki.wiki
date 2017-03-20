@@ -1,4 +1,7 @@
 # Enterprise Ethereum Business Innovation Group
+
+NOTE: These are old notes written by members of ConsenSys in thinking initially about the Enterprise Ethereum Alliance. To visit the actual Enterprise Ethereum Alliance, you must be a member. Go to http://github.com/entethalliance
+
 ### [Mission Statement](https://github.com/EntEth/Wiki/wiki/Mission-Statement)
 ### [Background](https://github.com/EntEth/Wiki/wiki/Background)
 
